@@ -1,0 +1,18 @@
+{
+  "name": "@check-cx/migrate",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "test": "node --experimental-strip-types --test src/*.test.ts"
+  },
+  "dependencies": {
+    "@check-cx/db": "workspace:*",
+    "@check-cx/domain": "workspace:*",
+    "tsx": "^4.20.5"
+  }
+}
